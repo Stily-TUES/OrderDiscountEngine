@@ -1,11 +1,13 @@
 package org.discount.models;
 
+import java.util.HashMap;
 import java.util.List;
 
 public class Order {
 
     private final int id;
     private final List<Product> items;
+    private final HashMap<Integer, Integer> productCounts = new HashMap<>();
     private double total = 0;
     private double discountApplied;
 
@@ -13,6 +15,7 @@ public class Order {
         this.id = id;
         this.items = items;
         this.total = calculateTotal();
+        countProducts();
     }
 
     public void applyDiscount(double discount) {
@@ -31,6 +34,16 @@ public class Order {
             sum += item.getPrice();
         }
         return sum;
+    }
+
+    private void countProducts() {
+        for (Product item : items) {
+            productCounts.put(item.getId(), productCounts.getOrDefault(item.getId(), 0) + 1);
+        }
+    }
+
+    public HashMap<Integer, Integer> getProductCounts() {
+        return productCounts;
     }
 
     public int getId() {

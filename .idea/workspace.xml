@@ -4,22 +4,16 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3858f2bb-4bcd-458c-b3b8-2a60b21a951a" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/discounts/Buy3Get1FreeRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/discounts/ComboDiscountRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/discounts/DiscountRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/discounts/PercentageDiscountRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/models/Order.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/models/Product.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/discount/services/CheckoutService.java" afterDir="false" />
+    <list default="true" id="3858f2bb-4bcd-458c-b3b8-2a60b21a951a" name="Changes" comment="feat: added Junit tests for all the functional methods &#10;Refactor: added HashMaps for product counts in Order and use it in ComboDiscountRule">
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/discount/discounts/Buy3Get1FreeRuleTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/discount/discounts/ComboDiscountRuleTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/discount/discounts/PercentageDiscountRuleTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/discount/models/OrderTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/discount/services/CheckoutServiceTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/discount/discounts/ComboDiscountRule.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/discount/discounts/ComboDiscountRule.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/org/discount/models/Order.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/org/discount/models/Order.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,6 +25,7 @@
       <list>
         <option value="Interface" />
         <option value="Class" />
+        <option value="JUnit5 Test Class" />
       </list>
     </option>
   </component>
@@ -49,13 +44,112 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
+    "JUnit.Buy3Get1FreeRuleTest.executor": "Coverage",
+    "JUnit.CheckoutServiceTest.checkoutWithMultipleDiscounts.executor": "Run",
+    "JUnit.CheckoutServiceTest.checkoutWithNoDiscounts.executor": "Run",
+    "JUnit.CheckoutServiceTest.executor": "Coverage",
+    "JUnit.ComboDiscountRuleTest.executor": "Coverage",
+    "JUnit.PercentageDiscountRuleTest.executor": "Coverage",
+    "JUnit.discount in Order_Discount_Engine.executor": "Coverage",
+    "JUnit.discounts in Order_Discount_Engine.executor": "Coverage",
+    "JUnit.models in Order_Discount_Engine.executor": "Coverage",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
     "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="org.discount.models" />
+      <recent name="org.discount.services" />
+      <recent name="org.discount.discounts" />
+    </key>
+  </component>
+  <component name="RunManager" selected="JUnit.CheckoutServiceTest.checkoutWithMultipleDiscounts">
+    <configuration name="CheckoutServiceTest.checkoutWithMultipleDiscounts" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Order_Discount_Engine" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.discount.services.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.discount.services" />
+      <option name="MAIN_CLASS_NAME" value="org.discount.services.CheckoutServiceTest" />
+      <option name="METHOD_NAME" value="checkoutWithMultipleDiscounts" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CheckoutServiceTest.checkoutWithNoDiscounts" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Order_Discount_Engine" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.discount.services.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.discount.services" />
+      <option name="MAIN_CLASS_NAME" value="org.discount.services.CheckoutServiceTest" />
+      <option name="METHOD_NAME" value="checkoutWithNoDiscounts" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="OrderTest.applyDiscountCannotReduceTotalBelowZero" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Order_Discount_Engine" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.discount.models.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="org.discount.models" />
+      <option name="MAIN_CLASS_NAME" value="org.discount.models.OrderTest" />
+      <option name="METHOD_NAME" value="applyDiscountCannotReduceTotalBelowZero" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="discount in Order_Discount_Engine" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Order_Discount_Engine" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/src/test/java/org/discount" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="java in Order_Discount_Engine" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Order_Discount_Engine" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/src/test/java" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.CheckoutServiceTest.checkoutWithMultipleDiscounts" />
+        <item itemvalue="JUnit.CheckoutServiceTest.checkoutWithNoDiscounts" />
+        <item itemvalue="JUnit.java in Order_Discount_Engine" />
+        <item itemvalue="JUnit.OrderTest.applyDiscountCannotReduceTotalBelowZero" />
+        <item itemvalue="JUnit.discount in Order_Discount_Engine" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -65,6 +159,58 @@
       <option name="presentableId" value="Default" />
       <updated>1761400639030</updated>
     </task>
+    <task id="LOCAL-00001" summary="adding take-home assessment">
+      <option name="closed" value="true" />
+      <created>1761406395061</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761406395061</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="d9812855-c657-45e0-a930-18574ddb6033" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+        <entry key="d9812855-c657-45e0-a930-18574ddb6033">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="adding take-home assessment" />
+    <MESSAGE value="feat: added Junit tests for all the functional methods &#10;Refactor: added HashMaps for product counts in Order and use it in ComboDiscountRule" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: added Junit tests for all the functional methods &#10;Refactor: added HashMaps for product counts in Order and use it in ComboDiscountRule" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Order_Discount_Engine$Buy3Get1FreeRuleTest.ic" NAME="Buy3Get1FreeRuleTest Coverage Results" MODIFIED="1761748031153" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>org.discount.discounts.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/Order_Discount_Engine$discounts_in_Order_Discount_Engine.ic" NAME="discounts in Order_Discount_Engine Coverage Results" MODIFIED="1761748060523" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/Order_Discount_Engine$PercentageDiscountRuleTest.ic" NAME="PercentageDiscountRuleTest Coverage Results" MODIFIED="1761747956988" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>org.discount.discounts.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/Order_Discount_Engine$models_in_Order_Discount_Engine.ic" NAME="models in Order_Discount_Engine Coverage Results" MODIFIED="1761748274434" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
+    <SUITE FILE_PATH="coverage/Order_Discount_Engine$ComboDiscountRuleTest.ic" NAME="ComboDiscountRuleTest Coverage Results" MODIFIED="1761760294351" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>org.discount.discounts.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/Order_Discount_Engine$CheckoutServiceTest.ic" NAME="CheckoutServiceTest Coverage Results" MODIFIED="1761760368620" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true">
+      <FILTER>org.discount.services.*</FILTER>
+    </SUITE>
+    <SUITE FILE_PATH="coverage/Order_Discount_Engine$discount_in_Order_Discount_Engine.ic" NAME="discount in Order_Discount_Engine Coverage Results" MODIFIED="1761760541104" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="true" />
   </component>
 </project>

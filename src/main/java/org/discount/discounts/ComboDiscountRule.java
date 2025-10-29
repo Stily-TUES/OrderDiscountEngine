@@ -13,16 +13,17 @@ public class ComboDiscountRule extends DiscountRule {
         this.desc = "5% off when buying " + productA.getName() +" and " + productB.getName() + " together";
     }
 
+
     @Override
-    public double calculateDiscount(Order order){
-        boolean hasA = false; //order.getItems().contains(productA)
-        boolean hasB = false;
-        for(var item : order.getItems()){
-            if(item.getId() == productA.getId()) hasA = true;
-            if(item.getId() == productB.getId()) hasB = true;
-        }
-        if(hasA && hasB) return order.getTotal() * 0.05;
-        return 0;
+    public double calculateDiscount(Order order) {
+        var productCounts = order.getProductCounts();
+
+        int countA = productCounts.getOrDefault(productA.getId(), 0);
+        int countB = productCounts.getOrDefault(productB.getId(), 0);
+
+        int pairs = countA > countB ? countB : countA;
+
+        return pairs * (productA.getPrice() + productB.getPrice()) * 0.05;
     }
 
 
